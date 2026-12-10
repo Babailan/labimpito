@@ -1,0 +1,9 @@
+{
+  "name": "labimpito",
+  "private": true,
+  "description": "LABIMPITO monorepo: Baybayin recognition and translation",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}

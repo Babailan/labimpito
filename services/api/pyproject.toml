@@ -1,0 +1,11 @@
+[project]
+name = "labimpito-api"
+version = "0.1.0"
+description = "LABIMPITO server: YOLO26 recognition, lexical reconstruction, GPT-4o ranking/translation"
+readme = "README.md"
+requires-python = ">=3.14"
+# Dependencies (fastapi, uvicorn, ultralytics, openai, ...) get added when the server is built.
+dependencies = []
+
+[tool.uv]
+package = false

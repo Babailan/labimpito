@@ -1,0 +1,43 @@
+# ---------- Python ----------
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# ---------- ML: datasets, training outputs, weights (too large for git) ----------
+ml/training/train/
+ml/training/valid/
+ml/training/test/
+ml/training/runs/
+*.pt
+*.onnx
+*.engine
+*.npy
+*.cache
+
+# ---------- JavaScript / React Native (Expo) ----------
+node_modules/
+.expo/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+android/
+ios/
+
+# ---------- Secrets ----------
+.env
+.env.*
+!.env.example
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

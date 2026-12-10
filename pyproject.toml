@@ -1,0 +1,14 @@
+# uv workspace root for LABIMPITO's Python projects.
+# One shared .venv / uv.lock for every member below.
+[tool.uv.workspace]
+members = ["ml/training", "services/api"]
+
+# CUDA build of PyTorch (RTX 4050). Applies to every workspace member.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu132", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cu132", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu132"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
